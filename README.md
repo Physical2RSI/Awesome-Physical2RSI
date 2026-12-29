@@ -20,7 +20,7 @@
 
 ## About the survey
 
-*Recursive self-improvement* (RSI) describes a system that improves not only its behavior but also the process by which it improves. Recent digital agents test this idea by rewriting their own code and checking each version with executable tests. Bringing these mechanisms into the physical world requires learning from partial observations through costly trials, while accounting for changing operating conditions and potentially irreversible consequences.
+Recursive self-improvement (RSI) describes a system that improves not only its behavior but also the process by which it improves. Recent digital agents test this idea by rewriting their own code and checking each version with executable tests. Bringing these mechanisms into the physical world requires learning from partial observations through costly trials, while accounting for changing operating conditions and potentially irreversible consequences.
 
 The survey positions RSI within robot learning and traces pathways from improving robot capabilities to improving the processes that generate them. It examines how physical experience can strengthen these improvement mechanisms, and when the resulting gains can support further self-improvement of the mechanisms themselves.
 
