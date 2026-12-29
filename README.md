@@ -2,7 +2,7 @@
 <div align="center">
   <a href="https://physical2rsi.github.io/"><img src="assets/readme-banner.png" width="1200" alt="Physical2RSI: Toward Recursive Self-Improvement in Physical AI. A painting in the style of Van Gogh: under a swirling starry sky, a small robot practises grasping a mug, files the change it kept, rewrites its own learning recipe, and climbs a step holding the improved recipe, while a golden trail loops back to the start."></a>
 
-  <p><strong><em>⭐ Star us if you find this useful!</em></strong></p>
+  <p><strong><em>⭐ Star the repo if you find this useful!</em></strong></p>
 
   <a href="https://arxiv.org/abs/2610.29677"><img src="https://img.shields.io/static/v1?label=&amp;message=arXiv+2610.29677&amp;color=b31b1b&amp;style=flat-square" alt="arXiv 2610.29677" height="18"></a>
   <a href="https://huggingface.co/papers/2610.29677"><img src="https://img.shields.io/static/v1?label=&amp;message=%F0%9F%A4%97+Hugging+Face+Papers&amp;color=ffd21e&amp;style=flat-square" alt="🤗 Hugging Face Papers" height="18"></a>
