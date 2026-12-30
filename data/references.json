@@ -6888,6 +6888,30 @@
     "doi": ""
   },
   {
+    "id": "wang2026reliableselfevolving",
+    "title": "Diving into Reliable Self-Evolving Agents: A Survey",
+    "authors": [
+      "Kaiqi Wang",
+      "Wenjin Hou",
+      "Yuchen Yan",
+      "Hongrui Jia",
+      "Zhisheng Zhong",
+      "Botao Ren",
+      "Yifei Chen",
+      "Songyang Zhang",
+      "Yongliang Shen",
+      "Jun Xiao",
+      "Yi Yang",
+      "Yueting Zhuang",
+      "Hehe Fan"
+    ],
+    "year": 2026,
+    "venue": "Preprints.org",
+    "type": "preprint",
+    "url": "https://doi.org/10.20944/preprints202609.0913.v1",
+    "doi": "10.20944/preprints202609.0913.v1"
+  },
+  {
     "id": "wu2023daydreamer",
     "title": "DayDreamer: World Models for Physical Robot Learning",
     "authors": [
