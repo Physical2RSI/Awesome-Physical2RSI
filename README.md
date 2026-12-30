@@ -7,7 +7,7 @@
   <a href="https://arxiv.org/abs/2610.29677"><img src="https://img.shields.io/static/v1?label=&amp;message=arXiv+2610.29677&amp;color=b31b1b&amp;style=flat-square" alt="arXiv 2610.29677" height="18"></a>
   <a href="https://huggingface.co/papers/2610.29677"><img src="https://img.shields.io/static/v1?label=&amp;message=%F0%9F%A4%97+Hugging+Face+Papers&amp;color=ffd21e&amp;style=flat-square" alt="🤗 Hugging Face Papers" height="18"></a>
   <a href="https://physical2rsi.github.io/"><img src="https://img.shields.io/static/v1?label=&amp;message=Project+website&amp;color=087f80&amp;style=flat-square" alt="Project website" height="18"></a>
-  <a href="https://physical2rsi.github.io/#references"><img src="https://img.shields.io/static/v1?label=&amp;message=380+references&amp;color=416cb3&amp;style=flat-square" alt="380 references" height="18"></a>
+  <a href="https://physical2rsi.github.io/#references"><img src="https://img.shields.io/static/v1?label=&amp;message=381+references&amp;color=416cb3&amp;style=flat-square" alt="381 references" height="18"></a>
   <a href="LICENSE"><img src="https://img.shields.io/static/v1?label=&amp;message=Code%3A+MIT&amp;color=65716e&amp;style=flat-square" alt="Code: MIT" height="18"></a>
   <a href="https://awesome.re"><img src="https://awesome.re/badge-flat2.svg" alt="Awesome" height="18"></a>
 
@@ -170,11 +170,11 @@ Six directions, the condition each mainly serves, its central question, and a be
 
 ## References
 
-380 bibliographic records from the survey, ordered from newest to oldest. Counts describe this collection; publication badges indicate the venue or record type. Inclusion does not imply that a paper demonstrates RSI. The [project website](https://physical2rsi.github.io/#references) adds search and filters.
+381 bibliographic records from the survey, ordered from newest to oldest. Counts describe this collection; publication badges indicate the venue or record type. Inclusion does not imply that a paper demonstrates RSI. The [project website](https://physical2rsi.github.io/#references) adds search and filters.
 
 | Conference | Journal | Preprint | Book | Other |
 | ---: | ---: | ---: | ---: | ---: |
-| 154 | 27 | 194 | 4 | 1 |
+| 154 | 27 | 195 | 4 | 1 |
 
 <img src="https://img.shields.io/static/v1?label=&amp;message=Conference&amp;color=416cb3&amp;style=flat-square" alt="Conference" height="18"> <img src="https://img.shields.io/static/v1?label=&amp;message=Journal&amp;color=087f80&amp;style=flat-square" alt="Journal" height="18"> <img src="https://img.shields.io/static/v1?label=&amp;message=Preprint&amp;color=a04865&amp;style=flat-square" alt="Preprint" height="18"> <img src="https://img.shields.io/static/v1?label=&amp;message=Book&amp;color=99700c&amp;style=flat-square" alt="Book" height="18"> <img src="https://img.shields.io/static/v1?label=&amp;message=Other&amp;color=65716e&amp;style=flat-square" alt="Other" height="18">
 
@@ -207,6 +207,7 @@ Six directions, the condition each mainly serves, its central question, and a be
 - Data-Centric Recursive Self-Improvement for Navigation via Policy-Synchronized Language-Action Dual Bootstrapping. [[paper](<https://arxiv.org/abs/2610.15782v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a04865&amp;style=flat-square" alt="arXiv" height="18">
 - Demonstration-Free Success-Probability Reward Learning for Generalist Robot Policies. [[paper](<https://arxiv.org/abs/2609.33653v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a04865&amp;style=flat-square" alt="arXiv" height="18">
 - DexTouch-WM: Learning Action-Conditioned Tactile World Models from Human Touch for Dexterous Robot Manipulation. [[paper](<https://arxiv.org/abs/2609.20649v2>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a04865&amp;style=flat-square" alt="arXiv" height="18">
+- Diving into Reliable Self-Evolving Agents: A Survey. [[paper](<https://doi.org/10.20944/preprints202609.0913.v1>)] <img src="https://img.shields.io/static/v1?label=&amp;message=Preprints.org&amp;color=a04865&amp;style=flat-square" alt="Preprints.org" height="18">
 - Do Better Imagined Rollouts Mean Better Robot Control? A Controlled Study of World-Model Evaluation Under Feedback. [[paper](<https://arxiv.org/abs/2609.02811>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a04865&amp;style=flat-square" alt="arXiv" height="18">
 - Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning. [[paper](<https://arxiv.org/abs/2608.24885>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a04865&amp;style=flat-square" alt="arXiv" height="18">
 - Don't Drop the Baton: Long-Horizon Robot Manipulation via Agentic Subtask Exploration and Transition-Aware Memory. [[paper](<https://arxiv.org/abs/2608.16889v3>)] <img src="https://img.shields.io/static/v1?label=&amp;message=arXiv&amp;color=a04865&amp;style=flat-square" alt="arXiv" height="18">

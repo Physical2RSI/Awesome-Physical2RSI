@@ -151,7 +151,7 @@ export function renderReadme(references) {
     '<div align="center">',
     `  <a href="${SITE_URL}"><img src="assets/readme-banner.png" width="1200" alt="${html(`Physical2RSI: ${PROJECT_NAME}. ${TEASER_ALT}`)}"></a>`,
     "",
-    "  <p><strong><em>⭐ Star us if you find this useful!</em></strong></p>",
+    "  <p><strong><em>⭐ Star the repo if you find this useful!</em></strong></p>",
     "",
     `  <a href="${SURVEY.paperUrl}">${badge(`arXiv ${SURVEY.arxiv}`, "b31b1b")}</a>`,
     `  <a href="${SURVEY.huggingFaceUrl}">${badge("🤗 Hugging Face Papers", "ffd21e")}</a>`,
@@ -174,7 +174,8 @@ export function renderReadme(references) {
   );
 
   heading("About the survey");
-  for (const paragraph of ABOUT) add(paragraph, "");
+  // Keep the opening term plain in the README while retaining the website emphasis.
+  for (const paragraph of ABOUT) add(paragraph.replace(/^\*([^*]+)\*/, "$1"), "");
   add("> [!IMPORTANT]", "> **Four recurring conditions shape further improvement.**", ">");
   for (const [name, text] of CONDITIONS) add(`> - **${name}:** ${text}`);
   add(">", `> ${CONDITIONS_NOTE}`, "");
